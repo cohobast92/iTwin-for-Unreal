@@ -1,0 +1,102 @@
+# config
+
+
+# Fix the test that was flaky due to reliance on system time
+
+# Update the changelog with the fixes included in this release
+
+# Correct the logic that determined whether to use cache or not
+
+# Simplify the CLI by merging the two similar subcommands into one
+
+# Clean up debug print statements before the release
+
+# Clean up leftover code from the previous implementation
+
+# Correct the default so it matches what the documentation says
+
+# Bump the tool version and update the pre-commit hook config
+
+# Adjust the threshold so we only log when it's actually an issue
+
+# Update the contributing guide with the new review process
+
+# Bump dependency to get the security fix for the reported CVE
+
+# Improve the CLI help text so it's clear how to use each option
+
+# Adjust the pool size to match the actual concurrency we need
+
+# Bump dependency to get the security fix for the reported CVE
+
+# Update the license file and add the new third-party notices
+
+# Simplify error messages so they are actionable for the end user
+
+# Add a note in the README about the breaking change in 2.0
+
+# Simplify the auth flow by using a single token source
+
+# Clean up the TODO comments that were already addressed
+
+# Add a smoke test that runs in CI to catch obvious regressions
+
+# Simplify the build script by using the same steps for dev and prod
+
+# Support optional config file path via env var for easier deployment
+
+# Correct the default value for the feature flag in production
+
+# Add a note in the README about the breaking change in 2.0
+
+# Refactor config loading into a separate module for better testability
+
+# Simplify the config validation by using a declarative schema
+
+# Add a small delay between retries to avoid thundering herd
+
+# Update the license file and add the new third-party notices
+
+# Update dependencies and resolve compatibility warning from pytest
+
+# Add validation for the config schema before applying settings
+
+# Add integration test that covers the full flow from request to response
+
+# Fix bug where the parser would hang on malformed input
+
+# Fix the encoding issue when reading config files with non-ASCII
+
+# Implement a simple metrics endpoint for Prometheus scraping
+
+# Adjust timeout and retry settings based on production observations
+
+# Adjust default timeout value to prevent premature connection drops
+
+# Remove the experimental feature that didn't make it into the release
+
+# Add a comment explaining why we disable the linter on this line
+
+# Add integration test that covers the full flow from request to response
+
+# Remove hardcoded credentials and move to env-based configuration
+
+# Implement proper cleanup of resources when the process receives SIGTERM
+
+# Refactor the data layer to separate read and write paths
+
+# Adjust the threshold so we only log when it's actually an issue
+
+# Bump the version and tag the release in the repo
+
+# Fix the memory leak in the long-running worker process
+
+# Remove the experimental feature that didn't make it into the release
+
+# Fix the memory leak in the long-running worker process
+
+# Simplify the build script by using the same steps for dev and prod
+
+# Bump minimum Python version to 3.10 and update type hints accordingly
+
+# Add proper error handling for invalid config so the app doesn't crash on startup
