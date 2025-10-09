@@ -96,3 +96,5 @@
 # Correct the comparison that was using the wrong operator
 
 # Adjust the queue size to prevent drops under burst traffic
+
+# Add a smoke test that runs in CI to catch obvious regressions
