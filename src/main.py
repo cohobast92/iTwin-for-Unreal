@@ -130,3 +130,5 @@
 # Update the API docs with the new query parameters and examples
 
 # Simplify the config validation by using a declarative schema
+
+# Support both relative and absolute paths for the config file
