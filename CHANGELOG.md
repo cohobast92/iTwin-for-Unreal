@@ -144,3 +144,6 @@
 
 ## 2025-10-15
 - Remove the deprecated wrapper and use the library API directly
+
+## 2025-10-15
+- Improve the setup script to check for required tools before running

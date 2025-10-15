@@ -94,3 +94,5 @@
 # Clean up the TODO comments that were already addressed
 
 # Bump version to 1.2.0 and add changelog entry for the new features
+
+# Handle the duplicate key case by merging the values instead of failing

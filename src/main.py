@@ -132,3 +132,5 @@
 # Simplify the config validation by using a declarative schema
 
 # Support both relative and absolute paths for the config file
+
+# Support both relative and absolute paths for the config file
