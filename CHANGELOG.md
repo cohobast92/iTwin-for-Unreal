@@ -141,3 +141,6 @@
 
 ## 2025-12-15
 - Adjust the threshold so we only log when it's actually an issue
+
+## 2025-10-15
+- Remove the deprecated wrapper and use the library API directly

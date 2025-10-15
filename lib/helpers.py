@@ -98,3 +98,5 @@
 # Adjust the queue size to prevent drops under burst traffic
 
 # Add a smoke test that runs in CI to catch obvious regressions
+
+# Simplify the build script by using the same steps for dev and prod

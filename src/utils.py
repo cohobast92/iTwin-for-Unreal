@@ -92,3 +92,5 @@
 # Handle missing optional field in the response without raising
 
 # Update the API docs with the new query parameters and examples
+
+# Update the deployment docs with the new environment variables
