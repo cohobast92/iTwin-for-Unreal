@@ -100,3 +100,5 @@
 # Add a smoke test that runs in CI to catch obvious regressions
 
 # Simplify the build script by using the same steps for dev and prod
+
+# Bump the Docker base image to get the latest security patches

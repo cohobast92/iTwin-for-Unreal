@@ -126,3 +126,5 @@
 # Bump the library version and pin the dependency in requirements
 
 # Improve the default config so it works out of the box for dev
+
+# Update the API docs with the new query parameters and examples
