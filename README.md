@@ -35,3 +35,5 @@ From **0.1.16**, types previously named `ITwinCesium…` were renamed back to `C
 See [LICENSE.md](LICENSE.md) (Apache 2.0).
 
 - Simplify the build script by using the same steps for dev and prod
+
+- Remove the temporary debug endpoint before the release
