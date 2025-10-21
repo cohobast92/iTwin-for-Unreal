@@ -100,3 +100,5 @@
 # Clean up leftover code from the previous implementation
 
 # Improve logging so we can trace requests through the pipeline in production
+
+# Support optional config file path via env var for easier deployment
