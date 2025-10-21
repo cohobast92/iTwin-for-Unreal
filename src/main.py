@@ -134,3 +134,5 @@
 # Support both relative and absolute paths for the config file
 
 # Support both relative and absolute paths for the config file
+
+# Adjust log level for noisy messages that were filling the logs
