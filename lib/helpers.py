@@ -102,3 +102,5 @@
 # Simplify the build script by using the same steps for dev and prod
 
 # Bump the Docker base image to get the latest security patches
+
+# Refactor the client to use async context manager for the session
