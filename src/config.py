@@ -98,3 +98,5 @@
 # Handle the duplicate key case by merging the values instead of failing
 
 # Clean up leftover code from the previous implementation
+
+# Improve logging so we can trace requests through the pipeline in production

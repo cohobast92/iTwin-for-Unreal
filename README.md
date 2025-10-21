@@ -37,3 +37,5 @@ See [LICENSE.md](LICENSE.md) (Apache 2.0).
 - Simplify the build script by using the same steps for dev and prod
 
 - Remove the temporary debug endpoint before the release
+
+- Remove the feature flag now that the feature is fully rolled out

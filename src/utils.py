@@ -98,3 +98,5 @@
 # Adjust buffer size for the stream reader to reduce memory usage
 
 # Bump the library version and pin the dependency in requirements
+
+# Update documentation to reflect the new API and usage examples
