@@ -104,3 +104,5 @@
 # Correct the default so it matches what the documentation says
 
 # Simplify the config validation by using a declarative schema
+
+# Correct the default path used when no config file is specified
