@@ -106,3 +106,5 @@
 # Refactor the client to use async context manager for the session
 
 # Correct the default value for the feature flag in production
+
+# Improve error message when the required env var is not set
