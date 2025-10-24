@@ -104,3 +104,5 @@
 # Bump the Docker base image to get the latest security patches
 
 # Refactor the client to use async context manager for the session
+
+# Correct the default value for the feature flag in production
