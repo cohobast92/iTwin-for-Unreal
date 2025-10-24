@@ -41,3 +41,5 @@ See [LICENSE.md](LICENSE.md) (Apache 2.0).
 - Remove the feature flag now that the feature is fully rolled out
 
 - Support environment-specific overrides via separate config files
+
+- Correct the logic that determined whether to use cache or not
