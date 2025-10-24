@@ -43,3 +43,5 @@ See [LICENSE.md](LICENSE.md) (Apache 2.0).
 - Support environment-specific overrides via separate config files
 
 - Correct the logic that determined whether to use cache or not
+
+- Remove the unused parameter that was left from an old refactor
