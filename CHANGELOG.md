@@ -147,3 +147,6 @@
 
 ## 2025-10-15
 - Improve the setup script to check for required tools before running
+
+## 2025-10-30
+- Refactor the client to use async context manager for the session
