@@ -110,3 +110,5 @@
 # Correct the timestamp format to use ISO 8601 for consistency
 
 # Remove deprecated CLI flag and update docs to use the new option
+
+# Simplify error messages so they are actionable for the end user
