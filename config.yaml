@@ -112,3 +112,5 @@
 # Remove deprecated CLI flag and update docs to use the new option
 
 # Simplify error messages so they are actionable for the end user
+
+# Implement basic rate limiting to avoid overwhelming the downstream service

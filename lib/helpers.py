@@ -108,3 +108,5 @@
 # Correct the default value for the feature flag in production
 
 # Improve error message when the required env var is not set
+
+# Simplify error messages so they are actionable for the end user
