@@ -150,3 +150,6 @@
 
 ## 2025-10-30
 - Refactor the client to use async context manager for the session
+
+## 2025-11-05
+- Handle the duplicate key case by merging the values instead of failing
