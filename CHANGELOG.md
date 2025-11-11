@@ -153,3 +153,6 @@
 
 ## 2025-11-05
 - Handle the duplicate key case by merging the values instead of failing
+
+## 2025-11-11
+- Refactor the main entry point to make it easier to test

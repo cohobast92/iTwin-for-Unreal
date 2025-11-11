@@ -45,3 +45,5 @@ See [LICENSE.md](LICENSE.md) (Apache 2.0).
 - Correct the logic that determined whether to use cache or not
 
 - Remove the unused parameter that was left from an old refactor
+
+- Support optional config file path via env var for easier deployment

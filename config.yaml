@@ -116,3 +116,5 @@
 # Implement basic rate limiting to avoid overwhelming the downstream service
 
 # Simplify the validation flow by reusing the same schema
+
+# Support config reload without restart via SIGHUP or file watch
