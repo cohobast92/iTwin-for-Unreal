@@ -102,3 +102,5 @@
 # Improve logging so we can trace requests through the pipeline in production
 
 # Support optional config file path via env var for easier deployment
+
+# Simplify the dependency injection so it's easier to mock in tests
