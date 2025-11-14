@@ -47,3 +47,5 @@ See [LICENSE.md](LICENSE.md) (Apache 2.0).
 - Remove the unused parameter that was left from an old refactor
 
 - Support optional config file path via env var for easier deployment
+
+- Bump the tool version and update the pre-commit hook config
