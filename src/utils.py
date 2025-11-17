@@ -102,3 +102,5 @@
 # Update documentation to reflect the new API and usage examples
 
 # Fix the test that was flaky due to reliance on system time
+
+# Fix bug where the parser would hang on malformed input
