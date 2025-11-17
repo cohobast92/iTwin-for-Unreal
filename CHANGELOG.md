@@ -159,3 +159,6 @@
 
 ## 2025-11-11
 - Support both relative and absolute paths for the config file
+
+## 2025-11-17
+- Handle timeout gracefully and return a clear error to the caller
