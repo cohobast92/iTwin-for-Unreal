@@ -114,3 +114,5 @@
 # Remove redundant check that was already covered by the validator
 
 # Simplify error messages so they are actionable for the end user
+
+# Support custom headers in the client for API key or auth tokens
