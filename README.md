@@ -49,3 +49,5 @@ See [LICENSE.md](LICENSE.md) (Apache 2.0).
 - Support optional config file path via env var for easier deployment
 
 - Bump the tool version and update the pre-commit hook config
+
+- Handle the case when the external service returns an empty list
