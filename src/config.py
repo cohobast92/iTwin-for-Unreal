@@ -108,3 +108,5 @@
 # Improve the startup time by lazy-loading the heavy modules
 
 # Handle the duplicate key case by merging the values instead of failing
+
+# Simplify the config validation by using a declarative schema
