@@ -51,3 +51,5 @@ See [LICENSE.md](LICENSE.md) (Apache 2.0).
 - Bump the tool version and update the pre-commit hook config
 
 - Handle the case when the external service returns an empty list
+
+- Implement request ID propagation for better tracing across services
