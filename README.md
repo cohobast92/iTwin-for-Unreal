@@ -53,3 +53,5 @@ See [LICENSE.md](LICENSE.md) (Apache 2.0).
 - Handle the case when the external service returns an empty list
 
 - Implement request ID propagation for better tracing across services
+
+- Improve logging so we can trace requests through the pipeline in production

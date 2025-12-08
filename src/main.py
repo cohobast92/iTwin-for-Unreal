@@ -144,3 +144,5 @@
 # Clean up the deprecated alias and point callers to the new name
 
 # Refactor the helper to accept an optional callback for progress
+
+# Fix the off-by-one error in the date range iterator
