@@ -162,3 +162,6 @@
 
 ## 2025-11-17
 - Handle timeout gracefully and return a clear error to the caller
+
+## 2025-12-08
+- Bump the Docker base image to get the latest security patches
