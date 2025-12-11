@@ -112,3 +112,5 @@
 # Simplify the config validation by using a declarative schema
 
 # Clean up duplicate logic between the sync and async code paths
+
+# Implement a small in-memory cache for the config to avoid re-reading

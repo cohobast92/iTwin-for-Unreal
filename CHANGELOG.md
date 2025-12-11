@@ -168,3 +168,6 @@
 
 ## 2025-12-11
 - Correct the default value for the feature flag in production
+
+## 2025-12-11
+- Bump the library version and pin the dependency in requirements
