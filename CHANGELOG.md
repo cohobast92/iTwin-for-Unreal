@@ -174,3 +174,6 @@
 
 ## 2025-12-11
 - Simplify the config merge logic so overrides are predictable
+
+## 2025-12-11
+- Fix the ordering of middleware so auth runs before the handler

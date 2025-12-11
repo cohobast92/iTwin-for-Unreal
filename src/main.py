@@ -146,3 +146,5 @@
 # Refactor the helper to accept an optional callback for progress
 
 # Fix the off-by-one error in the date range iterator
+
+# Remove redundant check that was already covered by the validator
