@@ -122,3 +122,5 @@
 # Clean up unused imports and fix formatting to match the project style guide
 
 # Support both relative and absolute paths for the config file
+
+# Bump the library version and pin the dependency in requirements

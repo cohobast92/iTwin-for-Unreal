@@ -55,3 +55,5 @@ See [LICENSE.md](LICENSE.md) (Apache 2.0).
 - Implement request ID propagation for better tracing across services
 
 - Improve logging so we can trace requests through the pipeline in production
+
+- Remove the temporary debug endpoint before the release

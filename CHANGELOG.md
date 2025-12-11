@@ -165,3 +165,6 @@
 
 ## 2025-12-08
 - Bump the Docker base image to get the latest security patches
+
+## 2025-12-11
+- Correct the default value for the feature flag in production
