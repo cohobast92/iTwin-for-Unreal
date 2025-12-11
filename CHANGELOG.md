@@ -171,3 +171,6 @@
 
 ## 2025-12-11
 - Bump the library version and pin the dependency in requirements
+
+## 2025-12-11
+- Simplify the config merge logic so overrides are predictable

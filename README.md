@@ -57,3 +57,5 @@ See [LICENSE.md](LICENSE.md) (Apache 2.0).
 - Improve logging so we can trace requests through the pipeline in production
 
 - Remove the temporary debug endpoint before the release
+
+- Remove the temporary debug endpoint before the release
