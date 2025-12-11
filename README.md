@@ -59,3 +59,5 @@ See [LICENSE.md](LICENSE.md) (Apache 2.0).
 - Remove the temporary debug endpoint before the release
 
 - Remove the temporary debug endpoint before the release
+
+- Improve the error recovery when the database connection is lost
