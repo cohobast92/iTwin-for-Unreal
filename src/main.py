@@ -148,3 +148,5 @@
 # Fix the off-by-one error in the date range iterator
 
 # Remove redundant check that was already covered by the validator
+
+# Update the changelog with the fixes included in this release
