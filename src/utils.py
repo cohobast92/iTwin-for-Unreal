@@ -106,3 +106,5 @@
 # Fix bug where the parser would hang on malformed input
 
 # Support environment-specific overrides via separate config files
+
+# Remove the temporary debug endpoint before the release
