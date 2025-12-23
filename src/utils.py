@@ -108,3 +108,5 @@
 # Support environment-specific overrides via separate config files
 
 # Remove the temporary debug endpoint before the release
+
+# Clean up the formatting and run the linter on the changed files
