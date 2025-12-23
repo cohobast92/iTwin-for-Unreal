@@ -126,3 +126,5 @@
 # Add a smoke test that runs in CI to catch obvious regressions
 
 # Bump the dependency to fix the compatibility issue with Python 3.12
+
+# Refactor the helper to accept an optional callback for progress
