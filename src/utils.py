@@ -110,3 +110,5 @@
 # Remove the temporary debug endpoint before the release
 
 # Clean up the formatting and run the linter on the changed files
+
+# Correct typo in the error message shown when validation fails
