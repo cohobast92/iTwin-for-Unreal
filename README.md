@@ -33,31 +33,3 @@ From **0.1.16**, types previously named `ITwinCesium…` were renamed back to `C
 ## License
 
 See [LICENSE.md](LICENSE.md) (Apache 2.0).
-
-- Simplify the build script by using the same steps for dev and prod
-
-- Remove the temporary debug endpoint before the release
-
-- Remove the feature flag now that the feature is fully rolled out
-
-- Support environment-specific overrides via separate config files
-
-- Correct the logic that determined whether to use cache or not
-
-- Remove the unused parameter that was left from an old refactor
-
-- Support optional config file path via env var for easier deployment
-
-- Bump the tool version and update the pre-commit hook config
-
-- Handle the case when the external service returns an empty list
-
-- Implement request ID propagation for better tracing across services
-
-- Improve logging so we can trace requests through the pipeline in production
-
-- Remove the temporary debug endpoint before the release
-
-- Remove the temporary debug endpoint before the release
-
-- Improve the error recovery when the database connection is lost
