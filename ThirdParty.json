@@ -1,0 +1,77 @@
+[
+  {
+    "name": "cesium-unreal",
+    "url": "https://github.com/CesiumGS/cesium-unreal",
+    "license": ["Apache 2.0"]
+  },
+  {
+    "name": "Boost",
+    "url": "https://www.boost.org/",
+    "license": ["Boost 1.0"],
+  },
+  {
+    "name": "reflect-cpp",
+    "url": "https://github.com/getml/reflect-cpp.git",
+    "license": ["MIT"]
+  },
+  {
+    "name": "tiny-process-library",
+    "url": "http://gitlab.com/eidheim/tiny-process-library",
+    "license": ["MIT"]
+  },
+  {
+    "name": "cpr",
+    "url": "https://github.com/libcpr/cpr",
+    "license": ["MIT"]
+  },
+  {
+    "name": "googletest",
+    "url": "https://github.com/google/googletest",
+    "license": ["BSD-3-Clause"]
+  },
+  {
+    "name": "httpmockserver",
+    "url": "https://github.com/seznam/httpmockserver",
+    "license": ["MIT"]
+  },
+  {
+    "name": "libmicrohttpd",
+    "url": "https://www.gnu.org/software/libmicrohttpd/",
+    "license": ["GNU LGPL v2.1"]
+  },
+  {
+    "name": "fmt",
+    "url": "https://github.com/fmtlib/fmt",
+    "license": ["MIT"]
+  },
+  {
+    "name": "UnrealTransformGizmo",
+    "url": "https://github.com/robinwood3d/UnrealTransformGizmo",
+    "license": [ "MIT" ]
+  },
+  {
+    "name": "VictoryPlugin53",
+    "url": "https://forums.unrealengine.com/t/ramas-extra-blueprint-nodes-for-ue5-no-c-required/231476",
+    "license": ["MIT"]
+  },
+  {
+    "name": "libassert",
+    "url": "https://github.com/jeremy-rifkin/libassert",
+    "license": [ "MIT" ]
+  },
+  {
+    "name": "stduuid",
+    "url": "https://github.com/mariusbancila/stduuid",
+    "license": [ "MIT" ]
+  }
+  {
+    "name": "UE5Coro",
+    "url": "https://github.com/landelare/ue5coro",
+    "license": ["BSD-3-Clause-Clear"]
+  },
+  {
+    "name": "singleton-cpp",
+    "url": "https://github.com/xhawk18/singleton-cpp",
+    "license": [ "MIT" ]
+  }
+]
